@@ -5,7 +5,7 @@ A single-player Texas Hold'em game against AI opponents. All chips are fictional
 ## ▶️ How to Play
 
 ### Option 1: Play online (easiest)
-**[Click here to play Gilded-Ace-game in your browser](https://github.com/YajS/glided-ace-game/blob/main/gilded-ace-game.html)**
+**[Click here to play Gilded-Ace-game in your browser](https://htmlpreview.github.io/?https://github.com/YajS/glided-ace-game/blob/main/gilded-ace-game.html)**
 
 ### Option 2: 
 
