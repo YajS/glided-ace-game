@@ -15,6 +15,8 @@ A single-player Texas Hold'em card game against AI opponents. All chips are fict
 
 No installation or server is required. Google Fonts are requested when available; the game has fallback fonts for offline play. Game setup and audio preferences may be saved in the browser's local storage.
 
+![Gilded Ace gameplay screenshot](gilded-ace-gameplay.gif)
+
 ## How it works
 
 - Each player receives two private cards. Community cards are dealt through the flop, turn, and river.
