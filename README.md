@@ -2,7 +2,12 @@
 
 A single-player Texas Hold'em game against AI opponents. All chips are fictional aurels; there are no real-money purchases or prizes.
 
-## Play
+## ▶️ How to Play
+
+### Option 1: Play online (easiest)
+**[Click here to play Gilded-Ace-game in your browser](https://github.com/YajS/glided-ace-game/blob/main/gilded-ace-game.html)**
+
+### Option 2: 
 
 1. Open [gilded-ace-game.html](gilded-ace-game.html) in a modern desktop or mobile browser.
 2. Choose one to five opponents, your starting stack, and the blinds. Optionally enable practice mode.
