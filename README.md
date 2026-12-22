@@ -1,4 +1,4 @@
-# Gilded Ace
+# Gilded Ace tournament game
 
 A single-player Texas Hold'em card game against AI opponents. All chips are fictional aurels; there are no real-money purchases or prizes.
 
